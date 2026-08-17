@@ -1,0 +1,54 @@
+p {
+    color: red;
+    font-weight: 700;
+    font-style: italic;
+    font-family: 'courier new', monospace;
+}
+
+.main-paragraph {
+    color: green;
+}
+
+#second-paragraph {
+    color: silver;
+}
+
+.list {
+    background-color: lightblue;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.list .list-item {
+    color: purple;
+    font-size: 20px;
+}
+
+.list-item {
+    font-size: large;
+}
+
+.list-item:first-child {
+    color: rgb(207, 0, 186);
+}
+
+.list-item:nth-child(2) {
+    color: blue;
+}
+
+.image {
+    width: 131px;
+    height: 176px;
+}
+
+.image-2 {
+    width: 26.2%;
+    height: 35.2%;
+}
+
+.image-3 {
+    width: 131px;
+    height: 176px;
+    background-image: url("https://upload.wikimedia.org/wikipedia/ru/thumb/8/8a/FC_Real_Madrid_Logo.svg/960px-FC_Real_Madrid_Logo.svg.png?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail");
+    background-size: cover;
+}
